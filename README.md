@@ -18,7 +18,7 @@ Django 5.2 to 6.1, Python 3.10 or newer, with PostgreSQL or SQLite. MySQL and Ma
 guarantee that a domain is connected once, because they have no conditional constraints.
 
 ```
-pip install git+https://github.com/arabyhost/django-customer-domains@1.0.0
+pip install django-customer-domains
 ```
 
 Write your own model. It holds the domain, and whom it belongs to:
